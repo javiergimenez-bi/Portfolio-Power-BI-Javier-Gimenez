@@ -22,7 +22,7 @@ Analizar la dotación, sueldos y desempeño de los empleados de SKU-DON para ide
 - **Dotación total:** 194 empleados
 - **Sueldo promedio:** $74,72 mil
 - **Evaluación promedio:** 7,56
-- **Edad promedio:** 45,86 años
+- **Edad promedio:** 45 años
 - **Production** es el departamento con mayor sueldo total: $4,5 mill.
 - **Admin Offices** tiene la mejor evaluación: 8,3
 - **Sales** tiene la evaluación más baja: 6,9
