@@ -1,10 +1,31 @@
-# Portfolio Power BI - Javier Gimenez
+Análisis de Recursos Humanos - SKU-DON
+Herramienta: Power BI Desktop Autor: Javier Gimenez
 
-Portfolio de proyectos de análisis de datos con Power BI.
+Problema
+Analizar la dotación, sueldos y desempeño de los empleados de SKU-DON para identificar dónde se concentra el personal, cómo se distribuyen los sueldos y qué áreas tienen mejor y peor evaluación.
 
-## Proyectos
-1. **DATAFUEL SA** - Análisis de costos de mantenimiento
-2. **Videojuegos** - Análisis de ventas globales 1980-2020
-3. **Población Mundial** - Análisis de población, esperanza de vida y mortalidad infantil
+Qué hice
+Dashboard de 4 páginas: Portada, Colaboradores, Análisis de Sueldo, Evaluación de Desempeño
+Mapa de empleados por Estado
+Gráficos de empleados por Departamento, Edad, Sueldo y Evaluación
+Gráfico de dispersión Sueldo vs Edad
+Donut de sueldo total por Género
+Ranking de evaluación por Jefe, Género y Departamento
+Tabla de detalle de empleados
 
-Cada carpeta tiene el archivo .pbix, capturas y su README con los hallazgos.
+Hallazgos clave
+Dotación total: 194 empleados
+Sueldo promedio: $74,72 mil
+Evaluación promedio: 7,56
+Edad promedio: 45,86 años
+Production es el departamento con mayor sueldo total: $4,5 mill.
+Admin Offices tiene la mejor evaluación: 8,3
+Sales tiene la evaluación más baja: 6,9
+A mayor edad, mayor sueldo, con dispersión en edades medias
+Evaluación similar entre géneros: Mujer 7,6 y Hombre 7,5
+
+Páginas
+Portada
+Colaboradores
+Análisis de Sueldo
+Evaluación de Desempeño
